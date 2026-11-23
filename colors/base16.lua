@@ -1,44 +1,44 @@
--- Custom Base16 colorscheme - matches Waywallen video wallpaper (Proguild3.mp4) + Noctalia desktop
--- Wallpaper blues extracted: schemecolor #0e2640, palette #2a4a6b #336593 #63a4d9
+-- Custom Base16 colorscheme - matches Waywallen "Minecraft Japanese Cabin" + Noctalia "Minecraft Cabin" palette
+-- (~/.config/noctalia/palettes/Minecraft Cabin.json); block names in comments
 local colors = {
-  base00 = "#131313", -- Background (window_bg)
-  base01 = "#1a2433", -- Lighter bg - blue-tinted (mix #131313 + #0e2640)
-  base02 = "#2a4a6b", -- Selection background (video palette 42,74,107)
-  base03 = "#7a8da6", -- Comments (blue-grey)
-  base04 = "#8aa0b8", -- Muted fg
-  base05 = "#e2e2e2", -- Foreground (window_fg, keep readable)
-  base06 = "#c6d0de", -- Light blue-grey
-  base07 = "#ffffff", -- Bright white
-  base08 = "#8ab4e0", -- Red -> blue (was #ffb4ab pink, now blue to match wallpaper)
-  base09 = "#c6d0de", -- Orange -> light blue-grey
-  base0A = "#c6d0de", -- Yellow -> light blue-grey
-  base0B = "#63a4d9", -- Keywords - wallpaper bright blue (99,164,217)
-  base0C = "#8ab4e0", -- Functions - light blue
-  base0D = "#336593", -- Types - mid blue (51,101,147)
-  base0E = "#5a8ec2", -- Operators - blue
-  base0F = "#7a8da6", -- Brown -> blue-grey
+  base00 = "#10151d", -- Background - night lake
+  base01 = "#1d2533", -- Lighter bg - deepslate
+  base02 = "#3b3550", -- Selection - dusk lavender
+  base03 = "#6b7289", -- Comments - stone
+  base04 = "#b9aec4", -- Muted fg - mist
+  base05 = "#ebe3e8", -- Foreground - clouds
+  base06 = "#d8cfdc", -- Light fg
+  base07 = "#fbf5f3", -- Bright white - snow
+  base08 = "#e06c5a", -- Red - redstone / boat
+  base09 = "#f0a070", -- Orange - copper
+  base0A = "#f2bc6b", -- Yellow - lantern
+  base0B = "#9ccf6e", -- Keywords - grass
+  base0C = "#f2a7d8", -- Functions / main accent - cherry leaves
+  base0D = "#6f9be0", -- Types - water
+  base0E = "#72d6c9", -- Operators - diamond
+  base0F = "#b07a52", -- Brown - oak planks
 }
 
 vim.g.colors_name = "base16"
 
--- Set terminal colors to match wallpaper blues + Noctalia (no pink)
+-- Terminal colors - same as Noctalia palette / ghostty
 local terminal_ansi_colors = {
-  "#1a2433", -- black (blue dark)
-  "#8ab4e0", -- red -> blue (was #ffb4ab)
-  "#63a4d9", -- green -> blue
-  "#c6d0de", -- yellow -> light blue-grey
-  "#336593", -- blue (51,101,147)
-  "#5a8ec2", -- magenta -> blue
-  "#8ab4e0", -- cyan (light blue)
-  "#e2e2e2", -- white
-  "#7a8da6", -- bright black (blue-grey)
-  "#8ab4e0", -- bright red -> blue
-  "#63a4d9", -- bright green -> blue
-  "#c6d0de", -- bright yellow
-  "#336593", -- bright blue
-  "#5a8ec2", -- bright magenta
-  "#8ab4e0", -- bright cyan
-  "#ffffff", -- bright white
+  "#1d2533", -- black (deepslate)
+  "#e06c5a", -- red (redstone)
+  "#8fc46a", -- green (grass)
+  "#f2bc6b", -- yellow (lantern)
+  "#6f9be0", -- blue (water)
+  "#e79ad0", -- magenta (cherry)
+  "#72d6c9", -- cyan (diamond)
+  "#d8cfdc", -- white (mist)
+  "#6b7289", -- bright black (stone)
+  "#ff8a78", -- bright red
+  "#b5e08a", -- bright green (lime)
+  "#ffd88a", -- bright yellow (gold)
+  "#9cc0ff", -- bright blue
+  "#ffbde8", -- bright magenta (petals)
+  "#9cf0e4", -- bright cyan
+  "#fbf5f3", -- bright white (snow)
 }
 
 for i, color in ipairs(terminal_ansi_colors) do
@@ -55,13 +55,13 @@ local highlights = {
   CursorLine = { bg = colors.base01 },
   Visual = { bg = colors.base02, fg = colors.base05 },
 
-  -- LSP Diagnostics (blue, no pink)
-  DiagnosticError = { fg = "#8ab4e0", bold = true },
-  DiagnosticWarn = { fg = colors.base06, bold = true },
+  -- LSP Diagnostics
+  DiagnosticError = { fg = colors.base08, bold = true },
+  DiagnosticWarn = { fg = colors.base0A, bold = true },
   DiagnosticInfo = { fg = colors.base05 },
   DiagnosticHint = { fg = colors.base04 },
-  DiagnosticUnderlineError = { undercurl = true, sp = "#8ab4e0" },
-  DiagnosticUnderlineWarn = { undercurl = true, sp = colors.base06 },
+  DiagnosticUnderlineError = { undercurl = true, sp = colors.base08 },
+  DiagnosticUnderlineWarn = { undercurl = true, sp = colors.base0A },
 
   -- Statusline / Bottom Bar (Separation from code)
   StatusLine = { fg = colors.base05, bg = colors.base01 }, -- Light bg for contrast

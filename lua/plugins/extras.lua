@@ -34,7 +34,7 @@ return {
     },
     config = function()
       require("nvim-silicon").setup({
-        font = "JetBrainsMono Nerd Font",
+        font = "MonaspiceXe Nerd Font",
         theme = "Dracula",
         pad_horiz = 100,
         pad_vert = 120,
