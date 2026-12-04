@@ -23,20 +23,20 @@ local P = {
   scrim                     = '#000000',
   primary                   = '#d4b55a',
   on_primary                = '#2a2005',
-  primary_container         = '#665116',
-  on_primary_container      = '#f4edd7',
+  primary_container         = '#4d4326',
+  on_primary_container      = '#d4b55a',
   secondary                 = '#cfc9bc',
   on_secondary              = '#22201c',
-  secondary_container       = '#8c784d',
-  on_secondary_container    = '#100e0b',
+  secondary_container       = '#4c4944',
+  on_secondary_container    = '#cfc9bc',
   tertiary                  = '#c4875a',
   on_tertiary               = '#2a1608',
-  tertiary_container        = '#533118',
-  on_tertiary_container     = '#f2e4d9',
+  tertiary_container        = '#483526',
+  on_tertiary_container     = '#d29466',
   error                     = '#e06a52',
   on_error                  = '#2b0a05',
-  error_container           = '#6f2010',
-  on_error_container        = '#f7dad4',
+  error_container           = '#512d24',
+  on_error_container        = '#f47c63',
   -- Terminal palette: used where a semantic hue matters (warn = yellow,
   -- added = green) and for :terminal buffers.
   yellow                    = '#d4b55a',
@@ -244,7 +244,7 @@ hi('MsgArea',       { fg = '#e5e3dd' })
 hi('ModeMsg',       { fg = '#d4b55a', bold = true })
 hi('SpecialKey',    { fg = '#65615a' })
 hi('Conceal',       { fg = '#a8a49c' })
-hi('WildMenu',      { fg = '#f4edd7', bg = '#665116' })
+hi('WildMenu',      { fg = '#d4b55a', bg = '#4d4326' })
 
 ---------------------------------------------------------------------------
 -- Legacy syntax (used when Tree-sitter / LSP aren't loaded).
@@ -283,15 +283,15 @@ hi('SpecialComment',{ fg = '#a8a49c', italic = true })
 hi('Debug',         { fg = '#e06a52' })
 hi('Underlined',    { fg = '#d4b55a', underline = true })
 hi('Error',         { fg = '#e06a52' })
-hi('Todo',          { fg = '#f4edd7', bg = '#665116', bold = true })
+hi('Todo',          { fg = '#d4b55a', bg = '#4d4326', bold = true })
 hi('Title',         { fg = '#e5e3dd', bold = true })
 hi('Directory',     { fg = '#d4b55a' })
 
 ---------------------------------------------------------------------------
 -- Selection, search, cursor.
 ---------------------------------------------------------------------------
-hi('Visual',        { fg = 'NONE',                                bg = '#665116' })
-hi('VisualNOS',     { fg = 'NONE',                                bg = '#665116' })
+hi('Visual',        { fg = 'NONE',                                bg = '#4d4326' })
+hi('VisualNOS',     { fg = 'NONE',                                bg = '#4d4326' })
 hi('Search',        { fg = '#2a2005',  bg = '#d4b55a' })
 hi('IncSearch',     { fg = '#2a2005',  bg = '#c4875a' })
 hi('CurSearch',     { fg = '#2a2005',  bg = '#d4b55a' })
@@ -329,7 +329,7 @@ hi('TabLine',       { fg = '#65615a',             bg = '#1c1a18' })
 hi('TabLineFill',   { bg = '#1c1a18' })
 hi('TabLineSel',    { fg = '#2a2005', bg = '#d4b55a', bold = true })
 hi('ColorColumn',   { bg = '#24221f' })
-hi('QuickFixLine',  { bg = '#665116', bold = true })
+hi('QuickFixLine',  { bg = '#4d4326', bold = true })
 hi('FoldLine',      { bg = '#24221f' })
 
 ---------------------------------------------------------------------------
@@ -345,10 +345,10 @@ hi('ConcealLevel3', { fg = '#cfc9bc', bg = 'NONE' })
 ---------------------------------------------------------------------------
 -- Diff.
 ---------------------------------------------------------------------------
-hi('DiffAdd',       { bg = '#665116' })
-hi('DiffChange',    { bg = '#8c784d' })
-hi('DiffDelete',    { fg = '#e06a52',          bg = '#6f2010' })
-hi('DiffText',      { bg = '#533118', bold = true })
+hi('DiffAdd',       { bg = '#4d4326' })
+hi('DiffChange',    { bg = '#4c4944' })
+hi('DiffDelete',    { fg = '#e06a52',          bg = '#512d24' })
+hi('DiffText',      { bg = '#483526', bold = true })
 hi('Added',         { fg = '#9aa36a' })
 hi('Changed',       { fg = '#d4b55a' })
 hi('Removed',       { fg = '#e06a52' })
@@ -356,8 +356,8 @@ hi('Removed',       { fg = '#e06a52' })
 ---------------------------------------------------------------------------
 -- Messages.
 ---------------------------------------------------------------------------
-hi('ErrorMsg',      { fg = '#f7dad4',       bg = '#6f2010' })
-hi('WarningMsg',    { fg = '#f2e4d9',    bg = '#533118' })
+hi('ErrorMsg',      { fg = '#f47c63',       bg = '#512d24' })
+hi('WarningMsg',    { fg = '#d29466',    bg = '#483526' })
 hi('MoreMsg',       { fg = '#d4b55a', bold = true })
 hi('Question',      { fg = '#cfc9bc', bold = true })
 hi('InfoMsg',       { fg = '#e5e3dd',               bg = '#24221f' })
@@ -366,7 +366,7 @@ hi('InfoMsg',       { fg = '#e5e3dd',               bg = '#24221f' })
 -- Completion menu (nvim-cmp, native pum, blink.cmp).
 ---------------------------------------------------------------------------
 hi('Pmenu',         { fg = '#e5e3dd',               bg = '#24221f' })
-hi('PmenuSel',      { fg = '#f4edd7',    bg = '#665116' })
+hi('PmenuSel',      { fg = '#d4b55a',    bg = '#4d4326' })
 hi('PmenuBorder',   { fg = '#65615a',                  bg = '#24221f' })
 hi('PmenuSbar',     { bg = '#2f2c28' })
 hi('PmenuThumb',    { bg = '#65615a' })
@@ -558,10 +558,10 @@ hi('DiagnosticHint',                 { fg = '#d4b55a' })
 hi('DiagnosticOk',                   { fg = '#d4b55a' })
 hi('DiagnosticUnnecessary',          { fg = '#65615a', italic = true })
 
-hi('DiagnosticVirtualTextError',     { fg = '#e06a52',    bg = '#6f2010' })
+hi('DiagnosticVirtualTextError',     { fg = '#e06a52',    bg = '#512d24' })
 hi('DiagnosticVirtualTextWarn',      { fg = '#d4b55a', bg = '#24221f' })
-hi('DiagnosticVirtualTextInfo',      { fg = '#cfc9bc',bg = '#8c784d' })
-hi('DiagnosticVirtualTextHint',      { fg = '#d4b55a',  bg = '#665116' })
+hi('DiagnosticVirtualTextInfo',      { fg = '#cfc9bc',bg = '#4c4944' })
+hi('DiagnosticVirtualTextHint',      { fg = '#d4b55a',  bg = '#4d4326' })
 hi('DiagnosticVirtualTextOk',        { fg = '#d4b55a', bold = true })
 
 hi('DiagnosticSignError',            { fg = '#e06a52' })
@@ -570,11 +570,11 @@ hi('DiagnosticSignInfo',             { fg = '#cfc9bc' })
 hi('DiagnosticSignHint',             { fg = '#d4b55a' })
 hi('DiagnosticSignOk',               { fg = '#d4b55a' })
 
-hi('DiagnosticFloatingError',        { fg = '#e06a52',    bg = '#6f2010' })
+hi('DiagnosticFloatingError',        { fg = '#e06a52',    bg = '#512d24' })
 hi('DiagnosticFloatingWarn',         { fg = '#d4b55a', bg = '#24221f' })
-hi('DiagnosticFloatingInfo',         { fg = '#cfc9bc',bg = '#8c784d' })
-hi('DiagnosticFloatingHint',         { fg = '#d4b55a',  bg = '#665116' })
-hi('DiagnosticFloatingOk',           { fg = '#d4b55a',  bg = '#665116' })
+hi('DiagnosticFloatingInfo',         { fg = '#cfc9bc',bg = '#4c4944' })
+hi('DiagnosticFloatingHint',         { fg = '#d4b55a',  bg = '#4d4326' })
+hi('DiagnosticFloatingOk',           { fg = '#d4b55a',  bg = '#4d4326' })
 
 hi('DiagnosticUnderlineError',       { sp = '#e06a52', undercurl = true })
 hi('DiagnosticUnderlineWarn',        { sp = '#d4b55a', undercurl = true })
@@ -606,8 +606,8 @@ hi('SnacksNormal',                   { fg = '#e5e3dd', bg = '#2f2c28' })
 hi('SnacksBorder',                   { fg = '#65615a', bg = '#2f2c28' })
 hi('SnacksTitle',                    { fg = '#2a2005', bg = '#d4b55a', bold = true })
 hi('SnacksBackdrop',                 { fg = 'NONE',                               bg = '#000000' })
-hi('SnacksWinSelect',                { fg = 'NONE',                               bg = '#665116' })
-hi('SnacksWinSelectNC',              { fg = 'NONE',                               bg = '#665116' })
+hi('SnacksWinSelect',                { fg = 'NONE',                               bg = '#4d4326' })
+hi('SnacksWinSelectNC',              { fg = 'NONE',                               bg = '#4d4326' })
 
 hi('SnacksDashboardNormal',          { fg = '#e5e3dd', bg = '#141311' })
 hi('SnacksDashboardHeader',          { fg = '#d4b55a', bold = true })
@@ -622,7 +622,7 @@ hi('SnacksPickerPreview',            { fg = '#a8a49c', bg = '#24221f' })
 hi('SnacksPickerPreviewBorder',      { fg = '#4a4640', bg = '#24221f' })
 hi('SnacksPickerPreviewTitle',       { fg = '#22201c', bg = '#cfc9bc', bold = true })
 hi('SnacksPickerMatch',              { fg = '#d4b55a', bold = true })
-hi('SnacksPickerSelection',          { fg = '#f4edd7', bg = '#665116' })
+hi('SnacksPickerSelection',          { fg = '#d4b55a', bg = '#4d4326' })
 hi('SnacksPickerSelectionBorder',    { fg = '#d4b55a' })
 hi('SnacksPickerCursor',             { fg = '#d4b55a' })
 hi('SnacksPickerCursorLine',         { bg = '#24221f' })
@@ -648,7 +648,7 @@ hi('SnacksNotifierIconError',        { fg = '#e06a52' })
 hi('SnacksNotifierIconDebug',        { fg = '#a8a49c' })
 hi('SnacksNotifierIconTrace',        { fg = '#65615a' })
 
-hi('SnacksScope',                    { fg = '#f4edd7', bg = '#665116', bold = true })
+hi('SnacksScope',                    { fg = '#d4b55a', bg = '#4d4326', bold = true })
 hi('SnacksZenMode',                  { fg = '#2a2005', bg = '#d4b55a', bold = true })
 hi('SnacksStatusline',               { link = 'StatusLine' })
 
@@ -734,10 +734,10 @@ hi('AerialLineBelow',    { fg = '#65615a' })
 ---------------------------------------------------------------------------
 -- Illuminate (word under cursor).
 ---------------------------------------------------------------------------
-hi('IlluminatedWord',       { bg = '#533118' })
-hi('IlluminatedWordText',   { bg = '#533118' })
-hi('IlluminatedWordYank',   { bg = '#665116' })
-hi('IlluminatedWordPaste',  { bg = '#8c784d' })
+hi('IlluminatedWord',       { bg = '#483526' })
+hi('IlluminatedWordText',   { bg = '#483526' })
+hi('IlluminatedWordYank',   { bg = '#4d4326' })
+hi('IlluminatedWordPaste',  { bg = '#4c4944' })
 
 ---------------------------------------------------------------------------
 -- Completion (nvim-cmp and blink.cmp).
@@ -752,7 +752,7 @@ hi('CmpItemKindMatchFuzzy', { fg = '#d4b55a', bold = true })
 
 hi('BlinkCmpMenu',              { fg = '#e5e3dd', bg = '#24221f' })
 hi('BlinkCmpMenuBorder',        { fg = '#65615a', bg = '#24221f' })
-hi('BlinkCmpMenuSelection',     { fg = '#f4edd7', bg = '#665116' })
+hi('BlinkCmpMenuSelection',     { fg = '#d4b55a', bg = '#4d4326' })
 hi('BlinkCmpLabel',             { fg = '#e5e3dd' })
 hi('BlinkCmpLabelMatch',        { fg = '#d4b55a', bold = true })
 hi('BlinkCmpLabelDeprecated',   { fg = '#65615a', strikethrough = true })
@@ -822,8 +822,8 @@ hi('TelescopePromptPrefix', { fg = '#d4b55a' })
 hi('TelescopePromptCounter',{ fg = '#a8a49c' })
 hi('TelescopeResultsTitle', { fg = '#2a1608', bg = '#c4875a', bold = true })
 hi('TelescopePreviewTitle', { fg = '#22201c', bg = '#cfc9bc', bold = true })
-hi('TelescopeSelection',    { fg = 'NONE', bg = '#665116' })
-hi('TelescopeSelectionCaret',{ fg = '#d4b55a', bg = '#665116' })
+hi('TelescopeSelection',    { fg = 'NONE', bg = '#4d4326' })
+hi('TelescopeSelectionCaret',{ fg = '#d4b55a', bg = '#4d4326' })
 hi('TelescopeMultiSelection',{ fg = '#d4b55a' })
 hi('TelescopeMultiIcon',    { fg = '#d4b55a' })
 hi('TelescopeMatching',     { fg = '#d4b55a', bold = true })
@@ -856,13 +856,13 @@ hi('NotifyInfoBody',        { fg = '#e5e3dd' })
 ---------------------------------------------------------------------------
 -- LSP references (peekDefinition, document highlights).
 ---------------------------------------------------------------------------
-hi('LspReferenceText',      { bg = '#533118', underline = true })
+hi('LspReferenceText',      { bg = '#483526', underline = true })
 hi('LspReferenceRead',      { bg = '#24221f', underline = true })
-hi('LspReferenceWrite',     { bg = '#665116', underline = true })
+hi('LspReferenceWrite',     { bg = '#4d4326', underline = true })
 hi('LspInlayHint',          { fg = '#65615a', bg = '#1c1a18', italic = true })
 hi('LspCodeLens',           { fg = '#65615a', italic = true })
 hi('LspCodeLensSeparator',  { fg = '#4a4640' })
-hi('LspSignatureActiveParameter', { fg = '#f4edd7', bg = '#665116', bold = true })
+hi('LspSignatureActiveParameter', { fg = '#d4b55a', bg = '#4d4326', bold = true })
 
 ---------------------------------------------------------------------------
 -- SIGUSR1 handler. Noctalia sends this signal after rewriting the file so

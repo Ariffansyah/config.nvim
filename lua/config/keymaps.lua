@@ -17,7 +17,15 @@ Snacks.toggle({
   set = function(on)
     vim.g.copilot_ghost = on
     for _, client in ipairs(vim.lsp.get_clients({ name = "copilot" })) do
-      vim.lsp.inline_completion.enable(on, { client_id = client.id })
+      -- Buffer by buffer: without a bufnr, Neovim 0.12 rebuilds each buffer's
+      -- ghost text with this client alone and drops the others' (Vi's).
+      local bufs = vim.tbl_keys(client.attached_buffers)
+      if #bufs == 0 then
+        vim.lsp.inline_completion.enable(on, { client_id = client.id })
+      end
+      for _, buf in ipairs(bufs) do
+        vim.lsp.inline_completion.enable(on, { client_id = client.id, bufnr = buf })
+      end
     end
   end,
 }):map("<leader>uP")
