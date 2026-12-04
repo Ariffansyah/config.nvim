@@ -19,6 +19,8 @@ This is my personal Neovim setup built on top of LazyVim. It's configured for fu
 - Advanced syntax highlighting via Treesitter
 - Smart autocompletion with blink.cmp
 - Fuzzy finding for files and text
+- Fast motion with flash.nvim (type 1-2 chars to jump anywhere on screen)
+- Floating windows for hover/docs/complete via edgy.nvim
 - Tree-based file explorer
 - Code snippets support
 - Multiple cursors and visual enhancements
@@ -337,8 +339,24 @@ Automatically adds closing brackets and quotes as you type:
 | `<leader>gr` | Reset git hunk    |
 | `<leader>gR` | Reset buffer      |
 | `<leader>gS` | Stage hunk        |
+| `<leader>ph` | Preview hunk (gitsigns) |
+| `<leader>hp` | Preview hunk inline (gitsigns) |
+| `<leader>bl` | Blame line (gitsigns) |
+| `<leader>hb` | Blame line, full (gitsigns) |
+| `<leader>hd` | Diff this (gitsigns) |
 | `]h`         | Next git hunk     |
 | `[h`         | Previous git hunk |
+
+### Fast Motion (flash.nvim)
+
+Type 1-2 characters to jump to a match anywhere on screen. Far faster than `f`/`t` for long lines.
+
+| Key       | Action                                  |
+| --------- | --------------------------------------- |
+| `F`       | Flash search forward (type to jump)     |
+| `<C-F>`   | Flash search backward (type to jump)    |
+| `t`       | Jump to a character (type to jump)      |
+| `T`       | Jump to a word (type to jump)           |
 
 ### Terminal
 
